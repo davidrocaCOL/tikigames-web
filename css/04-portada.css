@@ -235,7 +235,7 @@
 }
 
 /* ===== Planes con su precio (30-oct-2026) ===== */
-.p-planes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.p-planes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; } /* 28-nov-2026: 5 planes (app 1.2.55: pase de 7 días) */
 .p-plan { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 24px 22px 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
 .p-plan h3 { font-size: 17px; font-weight: 800; color: var(--g); }
 .p-plan-precio { display: flex; align-items: baseline; gap: 6px; }
@@ -250,8 +250,9 @@
 .p-planes-nota { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 18px; }
 .p-planes-nota a { color: var(--cyan); }
 .footer-afiliado { color: var(--text-dim); font-size: 12px; }
-@media (max-width: 1000px) { .p-planes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .p-planes { grid-template-columns: 1fr; } }
+@media (max-width: 1100px) { .p-planes { display: flex; flex-wrap: wrap; justify-content: center; } .p-plan { flex: 0 1 calc((100% - 28px) / 3); min-width: 0; } }
+@media (max-width: 760px) { .p-plan { flex-basis: calc((100% - 14px) / 2); } }
+@media (max-width: 560px) { .p-plan { flex-basis: 100%; } }
 
 /* ===== 5-nov-2026: la web al día con la app 1.2.19 (Ace: «A en las tres») ===== */
 

@@ -1,7 +1,7 @@
 /* ============================================
    TIKIGAMES - NOVEDADES DE LA APP (pages/comunidad.html)
    Las mismas tarjetas que enseña la app en «X cosas nuevas»
-   (TikiGames/js/13y-novedades.js; 26-nov-2026: las de la 1.2.54: World Map 3D, la Configuración en lista y VacBot Simulator).
+   (TikiGames/js/13y-novedades.js; 28-nov-2026: las de la 1.2.55: más fluida, Podio nuevo, interruptores y letras).
    Cuando la app saque una versión con
    novedades nuevas, se copian aquí arriba.
    El número de la última versión y su fecha se leen solos de GitHub.
@@ -9,15 +9,15 @@
    ============================================ */
 
 const NOVEDADES_WEB = {
-  version: '1.2.54',   // (solo se ve un instante: la versión publicada se lee de GitHub)
-  entrada: '1.2.54',   // la entrada de NOVEDADES (TikiGames/js/13y-novedades.js) de la que salen estas tarjetas; la revisión automática la compara
+  version: '1.2.55',   // (solo se ve un instante: la versión publicada se lee de GitHub)
+  entrada: '1.2.55',   // la entrada de NOVEDADES (TikiGames/js/13y-novedades.js) de la que salen estas tarjetas; la revisión automática la compara
   cosas: [
-    { c: '#ff0050', t: 'World Map 3D ya está', d: 'Cada país sube en el mundo, capa a capa', ic: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>' },
-    { c: '#ff0050', t: 'Configuración en lista', d: 'Añade, cambia o quita cualquier regalo, como quieras', ic: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>' },
-    { c: '#ff0050', t: 'Tres juegos a tu manera', d: 'Stairs to Heaven, Shred a Billion y VacBot Simulator', ic: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>' },
-    { c: '#ff0050', t: 'Probar y detener', d: 'Pruebas un regalo y lo paras cuando quieras', ic: '<rect x="6" y="6" width="12" height="12" rx="2"/>' },
-    { c: '#ff0050', t: 'Arranque más limpio', d: 'La app abre sin ventana blanca', ic: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>' },
-    { c: '#ff0050', t: 'VacBot Simulator ya está', d: 'Tu chat llena la casa de confeti y tú la limpias · en Juegos → Mods', ic: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M4 12h2"/>' },
+    { c: '#ff0050', t: 'Más fluida en directo', d: 'Menos trabajo para tu PC mientras transmites', ic: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>' },
+    { c: '#ff0050', t: 'Podio de récords nuevo', d: 'Escalones, listas, barras 3D y «Ver ejemplo»', ic: '<path d="M9 21V10h6v11M3 21v-7h6M15 21v-5h6v5M2 21h20"/>' },
+    { c: '#ff0050', t: 'Stream Deck al momento', d: 'Los sonidos suenan en cuanto pulsas', ic: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>' },
+    { c: '#ff0050', t: 'Encender y apagar, como en el móvil', d: 'Todos los Sí y No, ahora interruptores', ic: '<rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/>' },
+    { c: '#ff0050', t: '56 letras para la app', d: 'En Apariencia, «Más letras»', ic: '<path d="M4 19L9 5l5 14M5.8 14h6.4"/><path d="M17 8v8M13 12h8"/>' },
+    { c: '#ff0050', t: 'Cambiar de cuenta sin líos', d: 'Tu suscripción y tu directo te siguen al momento', ic: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>' },
   ],
 };
 
