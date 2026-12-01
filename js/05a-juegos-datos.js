@@ -20,6 +20,10 @@ const CATEGORIAS = [
 // texto: una línea para la tarjeta · largo: lo que dice la ficha (el texto de cada juego en la app, juegos.json)
 // 22-nov-2026: la web al día con la app 1.2.47: los 19 juegos publicados, los más nuevos primero (sin los BETA)
 const JUEGOS = [
+  // 1-dic-2026 (revisión automática): Dragon Race, de la app 1.2.62
+  { id: 'dragonrace', nombre: 'Dragon Race', cats: ['carreras', 'paises'], nuevo: true,
+    texto: 'Carrera de dragones por aros y paisajes.',
+    largo: 'Carrera de dragones en 3D por países. Cada país vuela con su dragón por aros a través de ocho paisajes: mar, acantilados, cascadas, tormenta, volcán, desierto, montañas nevadas e islas flotantes. Los regalos los impulsan con poderes de dragón; gana el país que más aros cruza cuando se acaba el reloj.' },
   // 26-nov-2026 (revisión automática): World Map 3D, de la app 1.2.54
   { id: 'worldmap3d', nombre: 'World Map 3D', cats: ['paises'], nuevo: true,
     texto: 'La Tierra en 3D, capa a capa.',
@@ -43,10 +47,10 @@ const JUEGOS = [
   { id: 'parchis', nombre: 'Parchís', cats: ['carreras', 'paises'], nuevo: true,
     texto: 'Carrera de figuritas en un parqués 3D.',
     largo: 'Carrera de figuritas por países en un parqués 3D sobre una mesa: los regalos, los tap-taps y los comentarios del directo mueven la ficha de cada país, con su música típica y efectos cada vez más grandes. Cada vuelta es un punto; gana el que más vueltas da cuando se acaba el tiempo.' },
-  { id: 'neonrace', nombre: 'Neon Race', cats: ['carreras', 'paises'], nuevo: true,
+  { id: 'neonrace', nombre: 'Neon Race', cats: ['carreras', 'paises'],
     texto: 'Motos de luz en una ciudad de neón.',
     largo: 'Carrera de motos de luz en 3D por países, de noche, sobre una pista elevada en una ciudad de neón. Cada país tiene su moto con sus colores y deja una estela de luz con ellos. Los regalos y los taps las aceleran; gana el país que da más vueltas.' },
-  { id: 'weddingparty', nombre: 'Wedding Party', cats: ['juntos'], nuevo: true,
+  { id: 'weddingparty', nombre: 'Wedding Party', cats: ['juntos'],
     texto: 'La fiesta después de la boda.',
     largo: 'La fiesta después de la boda: los novios en su tarima, los invitados bailando salsa, merengue y reggaetón alrededor y la banda en vivo. Cada regalo da un papel en la fiesta (invitado, músico, novio o novia) o lanza el ramo, la lluvia de dinero o la fiesta disco.' },
   { id: 'trompobattle', nombre: 'Trompo Battle', cats: ['juntos'],
