@@ -29,7 +29,7 @@ const JUEGOS = [
     texto: 'La Tierra en 3D, capa a capa.',
     largo: 'La Tierra en 3D: cada país sube capa a capa con los colores de su bandera y la foto de quien puso la última. Gana la ronda el que más metros tenga.' },
   // 24-nov-2026 (revisión automática): Stairs to Heaven, de la app 1.2.50
-  { id: 'stairstoheaven', nombre: 'Stairs to Heaven', cats: ['buenos'], nuevo: true,
+  { id: 'stairstoheaven', nombre: 'Stairs to Heaven', cats: ['buenos'],
     texto: 'Escalera al cielo: buenos contra malos.',
     largo: 'Escalera al cielo: los regalos de los buenos te suben escalones y los de los malos te bajan.' },
   { id: 'futbolito', nombre: 'Futbolito', cats: ['futbol', 'paises'],
@@ -149,7 +149,7 @@ const MODS = [
     texto: 'Limpia la casa antes de que el chat la ensucie.',
     largo: 'Limpia la casa con la aspiradora robot antes de que el chat la vuelva a ensuciar. Los regalos buenos limpian, los malos ensucian.',
     autor: 'RadioactiveElephant', tienda: 'https://store.steampowered.com/app/4297050' },
-  { id: 'shredabillion', nombre: 'Shred a Billion', cats: ['mod'], nuevo: true,
+  { id: 'shredabillion', nombre: 'Shred a Billion', cats: ['mod'],
     texto: 'Tritura el dinero antes de que el chat lo devuelva.',
     largo: 'Vacía la bóveda de dinero y tritúralo antes de que el chat la vuelva a llenar. Los regalos buenos quitan, los malos ponen.',
     autor: 'ImSoTiredStudio', tienda: 'https://store.steampowered.com/app/5472080' },
