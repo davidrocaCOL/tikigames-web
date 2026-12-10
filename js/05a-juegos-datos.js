@@ -20,12 +20,16 @@ const CATEGORIAS = [
 // texto: una línea para la tarjeta · largo: lo que dice la ficha (el texto de cada juego en la app, juegos.json)
 // 22-nov-2026: la web al día con la app 1.2.47: los 19 juegos publicados, los más nuevos primero (sin los BETA)
 const JUEGOS = [
+  // 10-dic-2026 (revisión automática): Snow Tree, publicado el 9-dic-2026
+  { id: 'snowtree', nombre: 'Snow Tree', cats: ['paises'], nuevo: true,
+    texto: 'Árboles de Navidad por países, capa a capa.',
+    largo: 'Un planeta nevado de bloques: cada país hace crecer su árbol de Navidad, capa a capa, con luces, bolas y adornos de su tierra. Gana la ronda el árbol más grande.' },
   // 1-dic-2026 (revisión automática): Dragon Race, de la app 1.2.62
   { id: 'dragonrace', nombre: 'Dragon Race', cats: ['carreras', 'paises'], nuevo: true,
     texto: 'Carrera de dragones por aros y paisajes.',
     largo: 'Carrera de dragones en 3D por países. Cada país vuela con su dragón por aros a través de ocho paisajes: mar, acantilados, cascadas, tormenta, volcán, desierto, montañas nevadas e islas flotantes. Los regalos los impulsan con poderes de dragón; gana el país que más aros cruza cuando se acaba el reloj.' },
   // 26-nov-2026 (revisión automática): World Map 3D, de la app 1.2.54
-  { id: 'worldmap3d', nombre: 'World Map 3D', cats: ['paises'], nuevo: true,
+  { id: 'worldmap3d', nombre: 'World Map 3D', cats: ['paises'],
     texto: 'La Tierra en 3D, capa a capa.',
     largo: 'La Tierra en 3D: cada país sube capa a capa con los colores de su bandera y la foto de quien puso la última. Gana la ronda el que más metros tenga.' },
   // 24-nov-2026 (revisión automática): Stairs to Heaven, de la app 1.2.50
@@ -145,7 +149,7 @@ function cargarJuegosVivos(alCambiar) {
    el crédito y el enlace de Steam de su creador. El texto, el creador y la tienda salen de la lista BASE de mods.js.
    La lista publicada (mods.json, sin los BETA) se lee sola como la de los juegos: un mod nuevo sale solo. */
 const MODS = [
-  { id: 'vacbotsimulator', nombre: 'VacBot Simulator', cats: ['mod'], nuevo: true,
+  { id: 'vacbotsimulator', nombre: 'VacBot Simulator', cats: ['mod'],
     texto: 'Limpia la casa antes de que el chat la ensucie.',
     largo: 'Limpia la casa con la aspiradora robot antes de que el chat la vuelva a ensuciar. Los regalos buenos limpian, los malos ensucian.',
     autor: 'RadioactiveElephant', tienda: 'https://store.steampowered.com/app/4297050' },
