@@ -20,12 +20,16 @@ const CATEGORIAS = [
 // texto: una línea para la tarjeta · largo: lo que dice la ficha (el texto de cada juego en la app, juegos.json)
 // 22-nov-2026: la web al día con la app 1.2.47: los 19 juegos publicados, los más nuevos primero (sin los BETA)
 const JUEGOS = [
+  // 15-dic-2026 (revisión automática): Mega Mop, publicado el 14-dic-2026
+  { id: 'superlimpio', nombre: 'Mega Mop', cats: ['buenos'], nuevo: true,
+    texto: 'Limpia el súper de Navidad con tu fregona.',
+    largo: 'Un supermercado de Navidad que los malos llenan de barro y un duende limpia con su fregona: lo manejas tú. Cada regalo de los malos ensucia (el regalo sorpresa que revienta, la estantería, el trineo desbocado, el camión del carbón, la avalancha de nieve sucia, la bola de carbón que viene del espacio) y cada regalo de los buenos limpia (robotitos, quitanieves, remolino de nieve, estrella de Navidad, trineo de Santa). Arriba, el barro que queda en millones: a cero, win de la limpieza.' },
   // 10-dic-2026 (revisión automática): Snow Tree, publicado el 9-dic-2026
   { id: 'snowtree', nombre: 'Snow Tree', cats: ['paises'], nuevo: true,
     texto: 'Árboles de Navidad por países, capa a capa.',
     largo: 'Un planeta nevado de bloques: cada país hace crecer su árbol de Navidad, capa a capa, con luces, bolas y adornos de su tierra. Gana la ronda el árbol más grande.' },
   // 1-dic-2026 (revisión automática): Dragon Race, de la app 1.2.62
-  { id: 'dragonrace', nombre: 'Dragon Race', cats: ['carreras', 'paises'], nuevo: true,
+  { id: 'dragonrace', nombre: 'Dragon Race', cats: ['carreras', 'paises'],
     texto: 'Carrera de dragones por aros y paisajes.',
     largo: 'Carrera de dragones en 3D por países. Cada país vuela con su dragón por aros a través de ocho paisajes: mar, acantilados, cascadas, tormenta, volcán, desierto, montañas nevadas e islas flotantes. Los regalos los impulsan con poderes de dragón; gana el país que más aros cruza cuando se acaba el reloj.' },
   // 26-nov-2026 (revisión automática): World Map 3D, de la app 1.2.54
