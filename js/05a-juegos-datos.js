@@ -20,8 +20,29 @@ const CATEGORIAS = [
 // texto: una línea para la tarjeta · largo: lo que dice la ficha (el texto de cada juego en la app, juegos.json)
 // 22-nov-2026: la web al día con la app 1.2.47: los 19 juegos publicados, los más nuevos primero (sin los BETA)
 const JUEGOS = [
-  // 15-dic-2026 (revisión automática): Mega Mop, publicado el 14-dic-2026
-  { id: 'superlimpio', nombre: 'Mega Mop', cats: ['buenos'], nuevo: true,
+  // 22-dic-2026: la web al día con la app 1.2.85: estos 5, y World Map pasa a llamarse Tiki World Map (con su portada nueva)
+  // Publicado el 22-dic-2026, de la app 1.2.85
+  { id: 'tikiwizards', nombre: 'Tiki Wizards', cats: ['buenos'], nuevo: true,
+    texto: 'Magos buenos contra magos oscuros.',
+    largo: 'Un camino de piedra que sube del bosque tenebroso, entre montañas, hasta lo alto de un castillo de magos. Cada regalo de los magos buenos trae a su mago con su hechizo y te lanza hacia arriba; cada regalo de los magos oscuros te tira hacia abajo. Arriba, aguanta la cuenta atrás y la win es tuya.' },
+  // Publicado el 19-dic-2026, de la app 1.2.83
+  { id: 'worldmaprealistic', nombre: 'Tiki World Map Realistic', cats: ['paises'], nuevo: true,
+    texto: 'El mundo real, conquistado a regalos.',
+    largo: 'El mundo real en 100 zonas: cada país lo conquista a punta de regalos con tanques, barcos, misiles y aviones, y con el mundo entero tiene que aguantar 60 segundos con su escudo.' },
+  // Publicado el 17-dic-2026, de la app 1.2.82
+  { id: 'tikidoom', nombre: 'Tiki Doom', cats: ['buenos'], nuevo: true,
+    texto: 'Sube la torre: héroes contra villanos.',
+    largo: 'Una torre en espiral hasta las nubes que subes tú, saltando de plataforma en plataforma. Cada regalo de los héroes trae a su personaje con su poder y su cinemática y te lanza hacia arriba; cada regalo de los villanos te tira hacia abajo. Arriba, aguanta la cuenta atrás y la win es tuya.' },
+  // Publicado el 15-dic-2026
+  { id: 'peluqueria', nombre: 'Barber Battle', cats: ['buenos'], nuevo: true,
+    texto: 'Corta el pelo antes de que crezca.',
+    largo: 'Una barbería en 3D de buenos contra malos. Los buenos le cortan el pelo al cliente con tijeras, la maquinita, un enjambre de tijeras, la Rapadora que baja del techo o un tornado de tijeras; los malos se lo hacen crecer a golpes cómicos: capón, bofetada, batazo, sartenazo, un mazo gigante o una lluvia de golpes con yunque. El pelo crece y se corta de verdad, mechón a mechón. Las tijeras las llevas tú. Arriba, los pelos que le quedan: a cero, win de los buenos; y si nadie corta, la melena crece sin tope, hasta el suelo.' },
+  // Publicado el 15-dic-2026
+  { id: 'rascacielos', nombre: 'Skyline Wash', cats: ['buenos'], nuevo: true,
+    texto: 'Limpia la torre desde la góndola.',
+    largo: 'Una torre de lujo que los malos ensucian y tú limpias desde la góndola con la hidrolavadora: la manejas tú. Cada regalo de los malos ensucia (palomas, grafiti con su nombre, el camión de barro, la alcantarilla de hollín, la avioneta de barro, la tormenta de polvo) y cada regalo de los buenos limpia (robotito limpiacristales, compañero en cuerda, dron lavador, camión de bomberos, helicóptero cisterna, la cascada del depósito). Arriba, la mugre que queda en millones: a cero, win de la limpieza.' },
+  // 15-dic-2026 (revisión automática): Tiki Mop (Mega Mop hasta el 22-dic-2026), publicado el 14-dic-2026
+  { id: 'superlimpio', nombre: 'Tiki Mop', cats: ['buenos'], nuevo: true,
     texto: 'Limpia el súper de Navidad con tu fregona.',
     largo: 'Un supermercado de Navidad que los malos llenan de barro y un duende limpia con su fregona: lo manejas tú. Cada regalo de los malos ensucia (el regalo sorpresa que revienta, la estantería, el trineo desbocado, el camión del carbón, la avalancha de nieve sucia, la bola de carbón que viene del espacio) y cada regalo de los buenos limpia (robotitos, quitanieves, remolino de nieve, estrella de Navidad, trineo de Santa). Arriba, el barro que queda en millones: a cero, win de la limpieza.' },
   // 10-dic-2026 (revisión automática): Snow Tree, publicado el 9-dic-2026
@@ -49,7 +70,7 @@ const JUEGOS = [
   { id: 'leavingearth', nombre: 'Leaving Earth', cats: ['juntos'],
     texto: 'Un viaje por el espacio con tu directo.',
     largo: 'Un viaje por el espacio con tu directo: quien comenta hace fila y sube al cohete. La tripulación esquiva asteroides comentando izquierda o derecha, los taps y los regalos reparan la nave y la mejoran (hasta 500 plazas), y en cada planeta llega un mensaje alienígena por descifrar.' },
-  { id: 'worldmap', nombre: 'World Map', cats: ['paises'],
+  { id: 'worldmap', nombre: 'Tiki World Map', cats: ['paises'],
     texto: 'El mundo en 100 zonas para pintar.',
     largo: 'El mundo en 100 zonas: cada país lo va pintando con sus colores a punta de regalos y, con el mundo entero, tiene que aguantar 60 segundos con su escudo.' },
   { id: 'parchis', nombre: 'Parchís', cats: ['carreras', 'paises'],
